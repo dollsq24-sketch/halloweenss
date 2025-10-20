@@ -1,0 +1,43 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-image: url('https://ibb.co/21K9kR5P');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Полупрозрачный фон для читаемости */
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#header {
+    font-size: 2.5em;
+    margin: 0 0 20px 0;
+}
+
+#subtext {
+    font-size: 1.2em;
+    margin: 0 0 30px 0;
+}
+
+#main-image {
+    max-width: 90%;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+#main-image:active {
+    transform: scale(0.95);
+}
